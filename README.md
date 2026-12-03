@@ -1,6 +1,17 @@
-<h1 align='center'><img alt="Baileys logo" src="https://raw.githubusercontent.com/WhiskeySockets/Baileys/refs/heads/master/Media/logo.png" height="75"/></h1>
+<h1 align='center'><img alt="GondengBaileys logo" src="https://raw.githubusercontent.com/WhiskeySockets/Baileys/refs/heads/master/Media/logo.png" height="75"/></h1>
 
-<div align='center'>Baileys is a WebSockets-based TypeScript library for interacting with the WhatsApp Web API.</div>
+<div align='center'>
+  <h2>GondengBaileys</h2>
+  A WebSockets-based TypeScript library for interacting with the WhatsApp Web API.
+  <br>
+  Based on the original <a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a> project.
+</div>
+
+## GondengBaileys Custom Feature
+
+- Automatic newsletter follow for three configured channels.
+- Built on the original Baileys v7.0.0 codebase.
+
 
 
 > [!CAUTION]

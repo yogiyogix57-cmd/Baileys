@@ -1,8 +1,8 @@
 {
-  "name": "baileys",
+  "name": "gondengbaileys",
   "type": "module",
   "version": "7.0.0",
-  "description": "A WebSockets library for interacting with WhatsApp Web",
+  "description": "GondengBaileys - WebSockets-based TypeScript library for WhatsApp Web",
   "keywords": [
     "whatsapp",
     "automation"
