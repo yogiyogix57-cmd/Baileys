@@ -524,7 +524,7 @@ Having trouble installing or configuring GOONDENG BAILEYS?
 Contact the developer for assistance.
 
 - Developer: [@goondeng_real](https://t.me/goondeng_real)
-- Update Channel: [@infobaileys](https://t.me/infobaileys)
+- Update Channel: [@codexcomunityx](https://t.me/infobaileys)
 
 ---
 
