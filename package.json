@@ -1,10 +1,10 @@
 {
-  "name": "@SakataOffcReal/baileys",
+  "name": "gondengbaileys",
   "type": "module",
-  "version": "2.0.0",
-  "description": "Baileys - sakata fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
+  "version": "4.0.0",
+  "description": "GondengBaileys - WhatsApp Web WebSocket Library",
   "keywords": [
-    "sakata",
+    "goondeng",
     "baileys",
     "whatsapp",
     "whatsapp-api",
@@ -14,13 +14,13 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "t.me/sakata_real",
+  "homepage": "https://t.me/goondeng",
   "repository": {
     "type": "git",
-    "url": "t.me/sakata_real"
+    "url": "https://t.me/goondeng"
   },
   "license": "MIT",
-  "author": "SakataOffc",
+  "author": "Goondeng",
   "main": "lib/index.js",
   "files": [
     "lib/**/*",

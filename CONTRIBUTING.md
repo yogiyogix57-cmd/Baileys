@@ -1,13 +1,13 @@
 # Contributing to PouCode
 
-Thanks for your interest in contributing! Sakata is a fork of
+Thanks for your interest in contributing! GOONDENG is a fork of
 [Baileys](https://github.com/WhiskeySockets/Baileys); contributions here follow
 similar conventions to the upstream project.
 
 ## Reporting issues
 
 - Search existing issues before opening a new one.
-- Include: Node.js version, `@SakataOffcReal/baileys` version, a minimal reproduction,
+- Include: Node.js version, `@GOONDENGOffcReal/baileys` version, a minimal reproduction,
   and the relevant log output (with sensitive data like phone numbers redacted).
 
 ## Submitting changes
@@ -22,7 +22,7 @@ similar conventions to the upstream project.
 ## Development setup
 
 ```bash
-git clone https://github.com/SakataOffcReal/baileys.git
+git clone https://github.com/GOONDENGOffcReal/baileys.git
 cd baileys
 npm install
 npm run build:tsc

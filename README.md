@@ -1,19 +1,19 @@
 
-# 🚀 SAKATA BAILEYS
+# 🚀 GOONDENG BAILEYS
 
 <p align="center">
-  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="SAKATA BAILEYS">
+  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="GOONDENG BAILEYS">
 </p>
 
 <p align="center">
   <b>Advanced WhatsApp Web API Library</b><br>
-  Modified Baileys by Sakata Official
+  Modified Baileys by GOONDENG
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/SakataOffcReal/baileys?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/SakataOffcReal/baileys?style=for-the-badge">
-  <img src="https://img.shields.io/github/license/SakataOffcReal/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/stars/GOONDENGOffcReal/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/GOONDENGOffcReal/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/license/GOONDENGOffcReal/baileys?style=for-the-badge">
   <img src="https://img.shields.io/badge/Node.js-21%2B-green?style=for-the-badge">
 </p>
 
@@ -21,7 +21,7 @@
 
 ## 📖 Introduction
 
-SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Sakata Official.
+GOONDENG BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by GOONDENG.
 
 Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich Messages, authentication support, media processing, and additional WhatsApp features.
 
@@ -29,14 +29,14 @@ Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich 
 
 ## 📦 Installation
 
-SAKATA BAILEYS can be installed directly from GitHub.
+GOONDENG BAILEYS can be installed directly from GitHub.
 
 ### Method 1 — GitHub Installation (Recommended)
 
 Install using npm:
 
 ```bash
-npm install github:SakataOffcReal/baileys
+npm install github:GOONDENGOffcReal/baileys
 ```
 
 ### Method 2 — Package.json
@@ -46,7 +46,7 @@ Add the following configuration to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
+    "@whiskeysockets/baileys": "github:GOONDENGOffcReal/baileys",
     "jimp": "^1.6.1"
   }
 }
@@ -164,7 +164,7 @@ Supported message types:
 
 ```js
 await sock.sendMessage(jid, {
-  text: "Hello from SAKATA BAILEYS!"
+  text: "Hello from GOONDENG BAILEYS!"
 });
 ```
 
@@ -173,7 +173,7 @@ await sock.sendMessage(jid, {
 ```js
 await sock.sendMessage(jid, {
   image: { url: "./image.jpg" },
-  caption: "SAKATA BAILEYS"
+  caption: "GOONDENG BAILEYS"
 });
 ```
 
@@ -211,7 +211,7 @@ await sock.sendMessage(jid, {
 await sock.sendMessage(jid, {
   document: { url: "./document.pdf" },
   mimetype: "application/pdf",
-  fileName: "SAKATA.pdf"
+  fileName: "GOONDENG.pdf"
 });
 ```
 
@@ -229,7 +229,7 @@ await sock.sendMessage(jid, {
 await sock.sendMessage(jid, {
   video: { url: "./animation.mp4" },
   gifPlayback: true,
-  caption: "SAKATA GIF"
+  caption: "GOONDENG GIF"
 });
 ```
 
@@ -253,12 +253,12 @@ await sock.sendMessage(jid, {
 ```js
 await sock.sendMessage(jid, {
   contacts: {
-    displayName: "Sakata Official",
+    displayName: "GOONDENG",
     contacts: [{
       vcard: [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "FN:Sakata Official",
+        "FN:GOONDENG",
         "TEL;type=CELL:+6281234567890",
         "END:VCARD"
       ].join("\n")
@@ -317,7 +317,7 @@ Create a poll:
 ```js
 await sock.sendMessage(jid, {
   poll: {
-    name: "SAKATA BAILEYS",
+    name: "GOONDENG BAILEYS",
     values: [
       "Option 1",
       "Option 2",
@@ -357,7 +357,7 @@ console.log(metadata);
 ```js
 await sock.groupUpdateSubject(
   jid,
-  "SAKATA BAILEYS"
+  "GOONDENG BAILEYS"
 );
 ```
 
@@ -366,7 +366,7 @@ await sock.groupUpdateSubject(
 ```js
 await sock.groupUpdateDescription(
   jid,
-  "Official SAKATA BAILEYS"
+  "Official GOONDENG BAILEYS"
 );
 ```
 
@@ -388,13 +388,13 @@ Example usage:
 
 ```js
 await sock.sendMessage(m.chat, {
-  text: "Sakata #1"
+  text: "GOONDENG #1"
 }, {
   noSelfSync: true
 });
 
 await sock.relayMessage(m.chat, {
-  text: "Sakata #1"
+  text: "GOONDENG #1"
 }, {
   noSelfSync: true
 });
@@ -425,7 +425,7 @@ await sock.newsletterFollow(
 
 ## 🔎 LID & PN Support
 
-SAKATA BAILEYS includes additional support for:
+GOONDENG BAILEYS includes additional support for:
 
 - LID Identification
 - Phone Number Identification
@@ -519,18 +519,18 @@ const sock = makeWASocket({
 
 ## 🆘 Support & Contact
 
-Having trouble installing or configuring SAKATA BAILEYS?
+Having trouble installing or configuring GOONDENG BAILEYS?
 
 Contact the developer for assistance.
 
-- Developer: [@sakata_real](https://t.me/sakata_real)
+- Developer: [@goondeng_real](https://t.me/goondeng_real)
 - Update Channel: [@infobaileys](https://t.me/infobaileys)
 
 ---
 
 <p align="center">
-  <b>🚀 SAKATA BAILEYS</b><br>
-  Modified WhatsApp Web API By Sakata Official
+  <b>🚀 GOONDENG BAILEYS</b><br>
+  Modified WhatsApp Web API By GOONDENG
   <br><br>
-  Made with ❤️ by Sakata Official
+  Made with ❤️ by GOONDENG
 </p>
